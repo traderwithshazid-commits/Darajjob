@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Daraj Job's</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Login Screen -->
+
+<div id="loginPage" class="login-page">
+
+<div class="login-card">
+
+<div class="logo">
+DJ
+</div>
+
+<h2>Daraj Job's</h2>
+
+<p class="subtitle">
+Login to Continue
+</p>
+
+<input
+type="text"
+id="username"
+placeholder="Phone Number or Email">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button
+onclick="loginUser()">
+
+Login
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Home Screen -->
+
+<div id="mainApp" class="hidden">
+
+<header>
+
+<div class="profile-box">
+
+<h3>My Profile</h3>
+
+<p id="profileName">
+
+Guest
+
+</p>
+
+</div>
+
+<div class="balance-box">
+
+<h3>
+
+My Balance
+
+</h3>
+
+<h2>
+
+<span id="balance">
+
+500
+
+</span>
+
+৳
+
+</h2>
+
+<button
+class="withdraw-btn"
+onclick="withdraw()">
+
+Withdraw
+
+</button>
+
+<div
+id="withdrawBox"
+class="hidden">
+
+<h4>
+
+Bkash Number
+
+</h4>
+
+<p>
+
+01760438368
+
+</p>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- Product Grid -->
+
+<div
+id="productContainer"
+class="product-grid">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
